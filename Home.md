@@ -1,4 +1,4 @@
-# Splash Sync Module for Prestahop
+# Splash Sync Module for Wordpress & WooCommerce
 
 Welcome to the Wordpress Module's Documentation!
 

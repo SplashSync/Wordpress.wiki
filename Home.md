@@ -1,4 +1,4 @@
-# Splash Sync Module for Wordpress & WooCommerce
+# Splash Sync for Wordpress & WooCommerce
 
 Welcome to the Wordpress Module's Documentation!
 

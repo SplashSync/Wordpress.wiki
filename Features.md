@@ -22,10 +22,10 @@ I.e: Imagine your company has two blogs, one for internal communication, one for
 - Prevent new posts on internal webesite from being published on external blog. 
 - Archive each revisions on our external servers.
 
-#### Share your key E-Commerce data across all your information systems
+#### WooCommerce - Share your key E-Commerce data across all your apps
 
 This module was designed to share your financial informations with all your business organization.
-Your Prestashop webshop will become one of your "sales channels".  
+Your WooCommerce webshop will become one of your "sales channels".  
 By using Splash for exporting and synchronizing all your sales informations, you can access all you sales in a single place.
 
 #### Synchronize Products Stocks
@@ -36,5 +36,5 @@ Once all your modules connected, use the Object Linked to identify and merge all
 This way, all similar informations will be shared and synchronized anywhere, from CRM, ERP, to E-Commerce.
 
 #### Consolidate & Simplify your Financial Analytics
-Orders and invoices will be automatically exported from Prestashop to any other applications you may connect! 
+Orders and invoices will be automatically exported from WooCommerce to any other applications you may connect! 
 Your financial analytics is easier... and with no efforts.

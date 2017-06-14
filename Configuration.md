@@ -19,12 +19,7 @@ Then, enter the keys on Plugin's configuration (take care not to forget any char
 
 ### Setup default Parameters
 
-To work correctly, this module need few parameters to be selected. These defaults values will be used upon objects creation/modification.
-
-![](https://raw.githubusercontent.com/wiki/SplashSync/Prestashop/img/screenshot_4.png)
-
-##### Default Language
-Select which language package module should use for communication with Splash Server.
+To work correctly, this module need few parameters to be selected. 
 
 ##### Default User
 Select which user will be used for all actions executed by Splash Module. 
@@ -36,4 +31,4 @@ Be aware Splash Module will take care of Users rights policy, this user must hav
 Each time you update your configuration, module will verify your parameters and ensure communication with Splash is working fine. 
 Ensure all tests are passed... this is critical!
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Prestashop/img/screenshot_5.png)
+![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_4.png)

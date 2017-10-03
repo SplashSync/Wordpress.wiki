@@ -4,7 +4,7 @@
 ### Easy Installation
 Wordpress offer possibility to install plugins directly from Wordpress Interface. 
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_5.png)
+![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_5.png)
 
 For sure, you can use it to install our module. If it didn't work, please use the manual installation.
 

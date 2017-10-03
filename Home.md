@@ -2,7 +2,7 @@
 
 Welcome to the Wordpress Module's Documentation!
 
-This module implement Splash Sync connector for Wordpress & WooCommerce. It provide access to multiples Objects for automated synchonisation through Splash Sync dedicated protocol.
+This module implement Splash Sync connector for Wordpress & WooCommerce. It provide access to multiples Objects for automated synchonization through Splash Sync dedicated protocol.
 
 If WooCommerce plugin is activated, Splash plugin will also share acces to WooCommerce object : Customers, Products, Orders, and more...
 

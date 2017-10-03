@@ -6,12 +6,19 @@ Beautiful designs, powerful features, and the freedom to build anything you want
 
 28% of the web uses WordPress, from hobby blogs to the biggest news sites online.
 
-Splash Plugin for Wordpress. Provide access to Pages & Posts Data.
+Splash Plugin for Wordpress provide access to Pages & Posts Data.
 
 If WooCommerce plugin is activated, it also provide access to Customers, Products, Orders & Invoices Data.
 
+#### WooCommerce - Share your key E-Commerce data across all your apps
 
-#### Simply publish your blog posts & articles accross all your websites 
+This module was designed to share your financial informations with all your business organization.
+
+Your WooCommerce webshop will become one of your "sales channels".  
+
+By using Splash for exporting and synchronizing all your sales informations, you can access all you sales in a single place.
+
+#### Simply publish your blog posts & articles across all your websites 
 
 If you have multiples blogs or websites, this module will bring to the highest level of automation for publishing & updating you posts from a single point and without any effort.
 
@@ -21,12 +28,6 @@ I.e: Imagine your company has two blogs, one for internal communication, one for
 - Decide if new posts on external website will be pushed to internal blog.
 - Prevent new posts on internal webesite from being published on external blog. 
 - Archive each revisions on our external servers.
-
-#### WooCommerce - Share your key E-Commerce data across all your apps
-
-This module was designed to share your financial informations with all your business organization.
-Your WooCommerce webshop will become one of your "sales channels".  
-By using Splash for exporting and synchronizing all your sales informations, you can access all you sales in a single place.
 
 #### Synchronize Products Stocks
 Products stocks are critical for your business! Avoid errors by synchronizing your stocks easily across all your applications. 

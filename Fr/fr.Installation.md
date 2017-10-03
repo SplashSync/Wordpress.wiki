@@ -4,6 +4,8 @@
 ### Installation Rapide
 Wordpress offre la possibilité d'installer des plugins directement à partir de l'interface Wordpress. 
 
+![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_5.png)
+
 Bien sûr, vous pouvez l'utiliser pour installer notre module. Si cela ne fonctionnait pas, utilisez l'installation manuelle.
 
 ### Installation Manuelle

@@ -2,9 +2,10 @@
 ## Configuration
 
 ### Activez le Modude 
-La configuration du module est disponible dans la configuration de Dolibarr **Configuration >> Modules >> Interfaces >> Splash** 
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_1.png)
+La configuration du module est disponible dans l'interface Admin de Wordpress de Dolibarr **Plugins >> Splash Connector** 
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_1.png)
 
 
 ### Connectez vous à votre compte Splash
@@ -20,24 +21,26 @@ Ensuite, entrez les clés de la configuration du module (attention à ne pas oub
 ### Configurer les paramètres par défaut
 
 Pour fonctionner correctement, le module a besoin de quelques paramètres. 
+
 Ces valeurs par défaut seront utilisées lors de la création / modification des objets.
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_4.png)
 
 ##### Langue par défaut
+
 Sélectionnez la langue par défaut à utiliser pour la communication avec les serveurs de Splash.
 
 ##### User par défaut
-Sélectionnez l'utilisateur qui sera utilisé pour toutes les actions exécutées par le module Splash.
-Nous recommandons fortement la création d'un utilisateur **dédié** pour Splash.
-Soyez conscient que le module Splash prends en compte la configuration des droits des utilisateurs, cet utilisateur doit donc disposer des droit appropriés pour interagir avec Dolibarr.
 
-##### Entrepôt / Compte bancaire / Méthode de Paiement
-Définissez ces valeurs à utiliser si aucune valeur n'est spécifiée. 
+Sélectionnez l'utilisateur qui sera utilisé pour toutes les actions exécutées par le module Splash.
+
+Nous recommandons fortement la création d'un utilisateur **dédié** pour Splash.
+
+Soyez conscient que le module Splash prends en compte la configuration des droits des utilisateurs, cet utilisateur doit donc disposer des droit appropriés pour interagir avec Dolibarr.
 
 ### Vérifiez les résultats des Self-Tests
 
 Chaque fois que vous mettez à jour votre configuration, le module vérifiera vos paramètres et vous assurera que la communication avec Splash fonctionne bien.
 Assurez-vous que tous les tests sont passés ... c'est critique!
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_5.png)
+![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_4.png)

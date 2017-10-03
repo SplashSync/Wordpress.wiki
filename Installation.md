@@ -8,8 +8,8 @@ For sure, you can use it to install our module. If it didn't work, please use th
 
 ### Manual Installation
 
-* Download latest stable version here : [Splash Modules](http://www.splashsync.com/en/modules/)
-* Copy module contents on Wordpress plugin's folder (wp-contents/plugin/splash)
+* Download latest stable version here : [Splash Modules](http://www.splashsync.com/en/)
+* Copy module contents on Wordpress plugin's folder (wp-contents/plugin/splash-connector)
 * Enable & Configure the module
 
 ## Requirements
@@ -19,12 +19,3 @@ For sure, you can use it to install our module. If it didn't work, please use th
 * (Optionnal) WooCommerce Plugin 3.0+ 
 * An active Splash Sync User Account
 
-## Documentation
-
-For the configuration guide and reference, see: [Wordpress Module Wiki](https://github.com/Wordpress/wiki)
-
-## Contributing
-
-Any Pull requests are welcome! 
-
-This module is part of [SplashSync](http://www.splashsync.com) project.

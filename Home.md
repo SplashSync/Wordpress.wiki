@@ -15,6 +15,13 @@ This documentation will focus on:
 * [Module Configuration](https://github.com/SplashSync/Wordpress/wiki/Configuration)
 
 ## More about Splash
+
 This module is part of [SplashSync](http://www.splashsync.com) project. 
 
 For more informations about Splash Sync, the way it works and how you can use it to connect your applications, please refer our [online documentation](http://www.splashsync.com).
+
+## Contributing
+
+Any Pull requests are welcome! 
+
+This module is part of [SplashSync](http://www.splashsync.com) project.

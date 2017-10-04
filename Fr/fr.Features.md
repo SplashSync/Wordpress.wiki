@@ -10,7 +10,7 @@ Le plugin Splash Sync pour Wordpress permet d'accéder aux données Pages et Mes
 
 Si le plugin WooCommerce est activé, il permet également d'accéder aux données clients, produits, commandes et factures.
 
-#### WooCommerce - Partagez ls données de votre E-Commerce avec toutes vos applications
+#### WooCommerce - Partagez vos données de E-Commerce avec toutes vos applications
 
 Ce module a été conçu pour partager vos informations financières avec toute votre organisation commerciale.
 

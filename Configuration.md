@@ -1,7 +1,7 @@
 
 ## Configuration
 
-### Enable the Modude 
+### Enable the Module 
 Configuration of your module is available in plugins interface Plugins >> Splash Connector 
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_1.png)

@@ -1,7 +1,7 @@
 
 ## Configuration
 
-### Activez le Modude 
+### Activez le Module 
 
 La configuration du module est disponible dans l'interface Admin de Wordpress de Dolibarr **Plugins >> Splash Connector** 
 

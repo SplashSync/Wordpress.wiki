@@ -36,7 +36,7 @@ Sélectionnez l'utilisateur qui sera utilisé pour toutes les actions exécutée
 
 Nous recommandons fortement la création d'un utilisateur **dédié** pour Splash.
 
-Soyez conscient que le module Splash prends en compte la configuration des droits des utilisateurs, cet utilisateur doit donc disposer des droit appropriés pour interagir avec Dolibarr.
+Soyez conscient que le module Splash prends en compte la configuration des droits des utilisateurs, cet utilisateur doit donc disposer des droit appropriés pour interagir avec Wordpress.
 
 ### Vérifiez les résultats des Self-Tests
 
